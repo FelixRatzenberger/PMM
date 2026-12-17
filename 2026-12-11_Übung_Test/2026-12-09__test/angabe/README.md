@@ -176,7 +176,9 @@ Versuch 1 (df = 1 und df = 6). Erkläre, warum sich der p-Wert ändert, obwohl X
 gleich bleibt.
 
 ```text
-<bitte hier Deine Antwort formulieren>
+p-Wert bei df = 3: 0,0040; bei df = 1: 0,00026; bei df = 6: 0,0381.
+
+X² bleibt mit 13,33 gleich, aber der p-Wert hängt auch von df ab: Die Freiheitsgrade bestimmen die Chi-Quadrat-Verteilung, mit der X² verglichen wird. Bei df = 1 ist die Verteilung schmaler, 13,33 liegt weiter außen, der p-Wert ist kleiner. Bei df = 6 ist die Verteilung breiter, 13,33 ist weniger extrem, der p-Wert ist größer. Der p-Wert entsteht also aus X² und df zusammen.
 ```
 
 **3b** (2 P) Was zeigt Versuch 2? Nenne X² bei den verdoppelten Zahlen und
@@ -184,7 +186,7 @@ erkläre, ob die Backlinien dadurch unterschiedlichere Ergebnisse liefern als
 vorher.
 
 ```text
-<bitte hier Deine Antwort formulieren>
+X² steigt von 13,33 auf 26,66 (p ≈ 0,0000069). Die Backlinien liefern aber nicht unterschiedlichere Ergebnisse: Die Anteile je Linie bleiben gleich (L4: 19/98 ≈ 19,4 % außerhalb, L1: 6/98 ≈ 6,1 %), weil nur jede Zelle verdoppelt wurde. X² wird größer, weil mehr Fälle in den Test eingehen – bei größerer Fallzahl werden gleiche prozentuelle Abweichungen stärker sichtbar. Die Stärke des Zusammenhangs ändert sich nicht.
 ```
 
 **3c** (2 P) Denke dir eine zweite Bäckerei mit derselben Kreuztabelle der
@@ -193,7 +195,7 @@ ob der p-Wert über oder unter 0,05 liegt. Wie lautet die Entscheidung über H�
 und was bedeutet sie für die vier Linien dieser Bäckerei, was nicht?
 
 ```text
-<bitte hier Deine Antwort formulieren>
+df = (4-1)·(2-1) = 3, der Grenzwert für p < 0,05 liegt bei df = 3 bei 7,81. 2,1 < 7,81, also p > 0,05 (ca. 0,55). H₀ wird nicht verworfen: Es gibt keinen statistisch nachweisbaren Zusammenhang zwischen Linie und Toleranz, die Unterschiede sind auch durch Zufall erklärbar. Das heißt aber nicht, dass die Linien gleich sind oder H₀ wahr ist. Über die Ursachen sagt der Test nichts aus.
 ```
 
 **3d** (2 P) In der Bäckerei gehen rund 392 Teiglinge in den Test ein, bei den
@@ -202,7 +204,7 @@ das, der Zusammenhang bei den Studierenden ist „4000-mal stärker"? Begründe 
 den beiden Gründen, die X² größer machen.
 
 ```text
-<bitte hier Deine Antwort formulieren>
+Nein. X² wird größer durch (1) die Fallzahl: 362 000 statt 392 Fälle – mit mehr Fällen werden gleiche prozentuelle Abweichungen stärker sichtbar; (2) die Tabellengröße: 10·6 = 60 Zellen (df = 45) statt 4·2 = 8 Zellen (df = 3) – mehr Zellen können mehr Abweichungen beisteuern. Ein Vergleich „4000-mal stärker“ ist daher nicht zulässig; bereinigt (Cramérs V) sind beide ähnlich stark (ca. 0,17 bzw. 0,18).
 ```
 
 ### Aufgabe 4
