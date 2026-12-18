@@ -213,7 +213,7 @@ Nein. X² wird größer durch (1) die Fallzahl: 362 000 statt 392 Fälle – mit
 niedrigsten Frauenanteil im Bachelor, jeweils mit dem Prozentsatz.
 
 ```text
-<bitte hier Deine Antwort formulieren>
+höchster Frauenanteil: Pädagogik (70.5%), niedrigster Frauenanteil: Informatik und Kommunikation (20.4%)
 ```
 
 **4b** (3 P) Nenne drei Zellen mit der größten Abweichung. Schreibe zu jeder:
@@ -221,7 +221,9 @@ Fachrichtung, Spalte, Abweichungswert und ob dort mehr oder weniger Studierende
 beobachtet werden als erwartet.
 
 ```text
-<bitte hier Deine Antwort formulieren>
+Informatik und Kommunikation, Bachelor_männlich: 79,9, mehr Männer als erwartet
+Pädagogik, Bachelor_weiblich: 69,4, mehr Frauen als erwartet
+Technik und Ingenieurwesen, Bachelor_männlich: 69,4, mehr Männer als erwartet
 ```
 
 **4c** (3 P) Beschreibe in drei bis vier Sätzen das Muster: Welche
@@ -229,12 +231,12 @@ Fachrichtungen sind von Frauen oder von Männern stärker besetzt als erwartet?
 Ändert sich das Muster vom Bachelor über den Master zum Doktorat?
 
 ```text
-<bitte hier Deine Antwort formulieren>
+Im Bachelor sind Frauen in Pädagogik (69,4), Kunst (30,9) und Gesundheit (19,7) stärker, Männer in Informatik (79,9) und Technik (69,4). Im Master ist es fast gleich, nur Wirtschaft und Recht ist bei beiden stärker (Frauen 44,4, Männer 53,2). Im Doktorat sind die Abweichungen kleiner, aber Technik ist bei Männern noch stärker (33,0) und Pädagogik bei beiden schwächer (Frauen -22,5, Männer -33,3). Das Muster bleibt also ähnlich, wird aber schwächer.
 ```
 
 **4d** (2 P) Nenne zwei mögliche Erklärungen für das Muster. Schreibe dazu
 einen Satz, was der Chi-Quadrat-Test über die Ursachen *nicht* aussagt.
 
 ```text
-<bitte hier Deine Antwort formulieren>
+Frauen wählen eher soziale Berufe, Männer eher technische, und die Berufschancen sind verschieden. Der Chi-Quadrat-Test zeigt nur, dass ein Zusammenhang da ist (X² = 54506, df = 45, p < 2,2e-16), aber nicht warum.
 ```
